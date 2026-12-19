@@ -24,6 +24,8 @@ jobs:
         run: |
           node --version
           node build-local.mjs
+          node --check site-copy/assets/app.js
+          node --input-type=module -e "await import('./server-local.mjs'); await new Promise(resolve => setTimeout(resolve, 250)); await import('./check-local.mjs'); process.exit(0);"
           node build-github-pages.mjs
       - uses: actions/upload-pages-artifact@v4
         with:

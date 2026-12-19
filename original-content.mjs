@@ -84,6 +84,7 @@ export function renderOriginalMain(lang, t, u, escape) {
             <div class="form__line">${input('email', 'email', 'email')}</div>
             <div class="form__line"><label class="form__field"><span class="form__label">${escape(t.fields.message)}</span><textarea name="message" placeholder="${escape(t.fields.message)}" aria-label="${escape(t.fields.message)}" maxlength="5000"></textarea></label></div>
             <div hidden aria-hidden="true"><input type="text" name="website" tabindex="-1" autocomplete="off"></div>
+            <p class="form__privacy">${escape(u.formPrivacyText)} <button type="button" data-policy="privacy">${escape(u.formPrivacyLink)}</button></p>
             <div class="form__btn"><button type="submit" class="btn btn_main">${escape(t.submit)}</button></div>
           </div>
           <div id="form-result" class="form__success" role="status" aria-live="polite" hidden>

@@ -35,6 +35,14 @@ for(const [language,route] of Object.entries({en:'/',es:'/es/',uk:'/uk/',ru:'/ru
     assert.ok(desktopLanguages.includes('href="'+href+'" lang="'+code+'" hreflang="'+code+'" aria-label="'),route+': language link '+code); checks++;
   }
   assert.ok(!html.includes('undefined'));
+  const pageData=JSON.parse(html.match(/<script type="application\/json" id="page-data">([\s\S]*?)<\/script>/)[1]);
+  for(const key of ['legalText','policyText','cookiePolicyText','cookiesText','necessaryText','formPrivacyText']) {
+    assert.ok(pageData.u[key]?.trim(),`${route}: populated ${key}`);checks++;
+  }
+  const policyButtons=[...html.matchAll(/<button\b[^>]*data-policy="[^"]+"[^>]*>/g)].map(match=>match[0]);
+  assert.equal(policyButtons.length,6);
+  assert.ok(policyButtons.every(button=>!(/\bdisabled\b/.test(button))),`${route}: active legal links`);checks++;
+  assert.ok(html.includes('class="footer__company"')&&html.includes('class="form__privacy"'));checks++;
   const hrIcons=[...html.matchAll(/<svg class="about__check"[^>]*>/g)].map(match=>match[0]);
   assert.equal(hrIcons.length,8,`${route}: one check per HR item`);
   assert.ok(hrIcons.every(icon=>icon.includes('aria-hidden="true"')&&icon.includes('focusable="false"')),`${route}: decorative checks must stay out of the accessibility tree`); checks++;
