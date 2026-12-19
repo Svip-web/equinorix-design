@@ -10,6 +10,7 @@
 !/build-local.mjs
 !/build-github-pages.mjs
 !/original-content.mjs
+!/footer-template.mjs
 !/check-local.mjs
 !/content-data.json
 !/ui-data.json
