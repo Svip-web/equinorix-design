@@ -47,7 +47,7 @@
       "PRL & workplace compliance"
     ],
     "contactTitle": "Let’s discuss your business needs",
-    "contactText": "Leave your request and our team will contact you shortly",
+    "contactText": "Leave your request and our team will contact you",
     "fields": {
       "name": "Full name",
       "company": "Company name",
@@ -121,7 +121,7 @@
       "PRL y cumplimiento de la normativa laboral"
     ],
     "contactTitle": "Hablemos de las necesidades de su negocio",
-    "contactText": "Deje su solicitud y nuestro equipo se pondrá en contacto con usted a la brevedad",
+    "contactText": "Deje su solicitud y nuestro equipo se pondrá en contacto con usted",
     "fields": {
       "name": "Nombre completo",
       "company": "Nombre de la empresa",
@@ -195,7 +195,7 @@
       "Охорона праці (PRL) та дотримання трудових норм"
     ],
     "contactTitle": "Обговорімо потреби вашого бізнесу",
-    "contactText": "Залиште запит, і наша команда зв’яжеться з вами найближчим часом",
+    "contactText": "Залиште запит, і наша команда зв’яжеться з вами",
     "fields": {
       "name": "Повне ім’я",
       "company": "Назва компанії",
@@ -269,7 +269,7 @@
       "Охрана труда (PRL) и соблюдение трудовых норм"
     ],
     "contactTitle": "Обсудим потребности вашего бизнеса",
-    "contactText": "Оставьте запрос, и наша команда свяжется с вами в ближайшее время",
+    "contactText": "Оставьте запрос, и наша команда свяжется с вами",
     "fields": {
       "name": "Полное имя",
       "company": "Название компании",
